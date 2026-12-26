@@ -1,0 +1,5 @@
+*
+!/.gitignore
+!/README.md
+!/DesktopBoard.cs
+!/build.ps1
